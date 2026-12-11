@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Stafford Riley Publishing develops practical educational resources for learners, families, and educators.">
+  <meta name="theme-color" content="#142b3b">
+  <title>Stafford Riley Publishing | Educational Resources</title>
+  <style>
+    :root {
+      --ink: #172b3a;
+      --muted: #5d6b75;
+      --paper: #fbfaf7;
+      --white: #ffffff;
+      --navy: #142b3b;
+      --blue: #2e6474;
+      --gold: #c99b52;
+      --line: #e6e2da;
+      --soft: #f1eee7;
+      --serif: Georgia, "Times New Roman", serif;
+      --sans: Arial, Helvetica, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); line-height: 1.6; }
+    a { color: inherit; }
+    .wrap { width: min(1120px, calc(100% - 40px)); margin: 0 auto; }
+    header { background: var(--white); border-bottom: 1px solid var(--line); }
+    .nav { min-height: 82px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { text-decoration: none; display: flex; align-items: center; gap: 13px; }
+    .mark { width: 42px; height: 42px; display: grid; place-items: center; background: var(--navy); color: var(--gold); font-family: var(--serif); font-size: 22px; font-weight: bold; }
+    .brand-name { display: block; font-family: var(--serif); font-size: 19px; letter-spacing: .02em; line-height: 1.15; }
+    .brand-sub { display: block; margin-top: 4px; color: var(--muted); font-size: 10px; letter-spacing: .16em; text-transform: uppercase; }
+    nav { display: flex; align-items: center; gap: 28px; }
+    nav a { text-decoration: none; color: var(--muted); font-size: 13px; }
+    nav a:hover { color: var(--blue); }
+    .nav-cta { padding: 11px 17px; background: var(--navy); color: white; }
+    .hero { padding: 92px 0 88px; background: linear-gradient(115deg, #f1eee7 0%, #fbfaf7 62%); }
+    .eyebrow { color: var(--blue); font-size: 11px; font-weight: bold; letter-spacing: .19em; text-transform: uppercase; }
+    h1, h2, h3 { font-family: var(--serif); font-weight: normal; line-height: 1.15; }
+    h1 { max-width: 740px; margin: 20px 0; font-size: clamp(42px, 6vw, 68px); letter-spacing: -.025em; }
+    .hero p { max-width: 610px; color: var(--muted); font-size: 17px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 13px; margin-top: 30px; }
+    .button { display: inline-block; padding: 14px 20px; text-decoration: none; font-size: 13px; font-weight: bold; }
+    .primary { background: var(--navy); color: white; }
+    .secondary { border: 1px solid #b9c1c3; color: var(--navy); }
+    section { padding: 78px 0; }
+    .section-head { max-width: 650px; margin-bottom: 34px; }
+    h2 { margin: 12px 0; font-size: clamp(32px, 4vw, 43px); }
+    .section-head p, .card p, .feature-copy p { color: var(--muted); }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .card { padding: 28px; background: var(--white); border: 1px solid var(--line); min-height: 210px; }
+    .card-number { color: var(--gold); font-family: var(--serif); font-size: 25px; }
+    .card h3 { margin: 18px 0 9px; font-size: 24px; }
+    .feature { background: var(--navy); color: white; }
+    .feature-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 65px; align-items: center; }
+    .feature .eyebrow { color: #e3bd7d; }
+    .feature h2 { font-size: clamp(34px, 4vw, 48px); }
+    .feature-copy p { color: #d0d9dd; }
+    .feature-panel { padding: 34px; border: 1px solid rgba(255,255,255,.2); background: rgba(255,255,255,.05); }
+    .pathways { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 25px; }
+    .pathway { padding: 17px 14px; background: rgba(255,255,255,.08); }
+    .pathway strong { display: block; font-family: var(--serif); font-size: 19px; font-weight: normal; }
+    .pathway span { display: block; margin-top: 5px; color: #cbd5d9; font-size: 12px; }
+    .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 70px; align-items: start; }
+    .about-grid p { color: var(--muted); }
+    .callout { padding: 28px; background: var(--soft); border-left: 3px solid var(--gold); }
+    footer { padding: 30px 0; background: #102330; color: #d4dde1; font-size: 12px; }
+    .footer-row { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+    footer a { color: #e7c58d; text-decoration: none; }
+    @media (max-width: 760px) {
+      .nav { padding: 16px 0; align-items: flex-start; flex-direction: column; }
+      nav { width: 100%; flex-wrap: wrap; gap: 15px 20px; }
+      .hero { padding: 66px 0; }
+      section { padding: 58px 0; }
+      .cards, .feature-grid, .about-grid { grid-template-columns: 1fr; gap: 22px; }
+      .pathways { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#top" aria-label="Stafford Riley Publishing home">
+        <span class="mark">SR</span>
+        <span><span class="brand-name">Stafford Riley Publishing</span><span class="brand-sub">Learning resources with purpose</span></span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#publishing">Our Focus</a>
+        <a href="#featured">Featured Program</a>
+        <a href="#about">About</a>
+        <a class="nav-cta" href="#contact">Get in Touch</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap">
+        <div class="eyebrow">Independent educational publishing</div>
+        <h1>Resources that help learners move forward.</h1>
+        <p>Stafford Riley Publishing develops thoughtful, practical learning resources designed to support students, families, and educators with clear instruction and purposeful practice.</p>
+        <div class="actions">
+          <a class="button primary" href="#featured">Explore our featured program</a>
+          <a class="button secondary" href="#about">Learn about SRP</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="publishing">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">What we publish</div>
+          <h2>Built around meaningful learning.</h2>
+          <p>Our work is focused on useful, accessible educational materials that make learning goals clear and give learners a structured way to build skills.</p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <div class="card-number">01</div>
+            <h3>Literacy & Reading</h3>
+            <p>Structured reading and language arts resources that support comprehension, fluency, vocabulary, and confident communication.</p>
+          </article>
+          <article class="card">
+            <div class="card-number">02</div>
+            <h3>Learning Workbooks</h3>
+            <p>Purposeful practice materials designed to reinforce core concepts and help learners make measurable progress.</p>
+          </article>
+          <article class="card">
+            <div class="card-number">03</div>
+            <h3>Educator Resources</h3>
+            <p>Practical instructional tools that help educators and families support learning with greater clarity and consistency.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="feature" id="featured">
+      <div class="wrap feature-grid">
+        <div class="feature-copy">
+          <div class="eyebrow">Featured development</div>
+          <h2>Grade 3 Reading Mastery</h2>
+          <p>A planned, comprehensive literacy program designed around Texas Grade 3 English Language Arts and Reading learning objectives.</p>
+          <p>Development is focused on a clear progression of instruction and practice, with differentiated learning pathways to support a range of student needs.</p>
+        </div>
+        <div class="feature-panel">
+          <div class="eyebrow">One learning goal. Multiple pathways.</div>
+          <div class="pathways">
+            <div class="pathway"><strong>Core</strong><span>Grade-level instruction and practice</span></div>
+            <div class="pathway"><strong>Supported</strong><span>Additional scaffolding and guidance</span></div>
+            <div class="pathway"><strong>Enrichment</strong><span>Greater depth and complexity</span></div>
+          </div>
+          <p style="color:#cbd5d9;font-size:13px;margin:25px 0 0;">Program details and availability will be announced as development milestones are completed.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap about-grid">
+        <div>
+          <div class="eyebrow">About the publisher</div>
+          <h2>Practical resources. Thoughtful design. Clear purpose.</h2>
+        </div>
+        <div>
+          <p>Stafford Riley Publishing is an independent publishing initiative focused on educational content and digital learning products. We believe strong resources should be organized, purposeful, and designed with the learner in mind.</p>
+          <div class="callout"><strong>Our approach</strong><br>Start with the learning objective. Build a clear path to understanding. Give learners meaningful opportunities to practice and grow.</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" style="padding-top:20px;">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Stay connected</div>
+          <h2>More learning resources are in development.</h2>
+          <p>For publishing, educational resource, or institutional inquiries, check back as our contact and product information is finalized.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-row">
+      <span>© <span id="year">2026</span> Stafford Riley Publishing. All rights reserved.</span>
+      <span>Independent educational publishing</span>
+    </div>
+  </footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
