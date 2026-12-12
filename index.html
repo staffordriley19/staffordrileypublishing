@@ -69,6 +69,23 @@
     footer { padding: 30px 0; background: #183D3A; color: #F4EBDD; font-size: 12px; }
     .footer-row { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
     footer a { color: #E7B39F; text-decoration: none; }
+    .form-section { background: #fff; }
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .form-card { padding: 30px; background: var(--white); border: 1px solid var(--line); }
+    .form-card h3 { margin: 0 0 8px; font-size: 27px; }
+    .form-card > p { color: var(--muted); font-size: 14px; margin: 0 0 22px; }
+    .field { margin-bottom: 15px; }
+    .field label { display: block; margin-bottom: 6px; color: var(--ink); font-size: 12px; font-weight: bold; }
+    .field input, .field select, .field textarea { width: 100%; padding: 12px; border: 1px solid #CFC8BC; border-radius: 0; background: #fff; color: var(--ink); font: inherit; font-size: 14px; }
+    .field textarea { min-height: 130px; resize: vertical; }
+    .consent { display: flex; align-items: flex-start; gap: 9px; margin: 15px 0; color: var(--muted); font-size: 12px; }
+    .consent input { margin-top: 4px; }
+    .form-button { border: 0; cursor: pointer; font: inherit; }
+    .form-button:disabled { opacity: .6; cursor: wait; }
+    .form-status { min-height: 24px; margin: 12px 0 0; color: var(--blue); font-size: 13px; }
+    .form-note { margin-top: 12px; color: var(--muted); font-size: 11px; }
+    .hp-field { position: absolute; left: -5000px; width: 1px; height: 1px; overflow: hidden; }
+    .form-frame { display: none; }
     @media (max-width: 760px) {
       .nav { padding: 12px 0; align-items: flex-start; flex-direction: column; }
       .brand-logo-wrap { width: 84px; height: 84px; }
@@ -169,13 +186,48 @@
       </div>
     </section>
 
-    <section id="contact" style="padding-top:20px;">
+    <section id="contact" class="form-section">
       <div class="wrap">
         <div class="section-head">
           <div class="eyebrow">Stay connected</div>
-          <h2>More learning resources are in development.</h2>
-          <p>For publishing, educational resource, or institutional inquiries, check back as our contact and product information is finalized.</p>
+          <h2>Keep in touch with Stafford Riley Publishing.</h2>
+          <p>Sign up for occasional updates about new educational resources, publishing news, and program availability. You can also contact us with questions or institutional inquiries.</p>
         </div>
+        <div class="form-grid">
+          <div class="form-card">
+            <h3>Get publishing updates</h3>
+            <p>Join the SRP mailing list for relevant announcements and new resource updates.</p>
+            <form class="srp-form" method="post" action="https://script.google.com/macros/s/AKfycbz1oGCdQbyJjb0EnkTcC1j0biXejsnWSuJJbjRpOW8VJLUoEAGbklY3q5nGvQkgpEwz/exec" target="srp-form-frame">
+              <input type="hidden" name="formType" value="subscriber">
+              <input type="hidden" name="source" value="SRP Website">
+              <div class="hp-field" aria-hidden="true"><label>Leave this field empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+              <div class="field"><label for="srp-first-name">First name</label><input id="srp-first-name" name="firstName" type="text" maxlength="100" autocomplete="given-name" required></div>
+              <div class="field"><label for="srp-sub-email">Email address</label><input id="srp-sub-email" name="email" type="email" maxlength="254" autocomplete="email" required></div>
+              <div class="field"><label for="srp-audience">I am a</label><select id="srp-audience" name="audienceType" required><option value="">Select one</option><option>Parent</option><option>Educator</option><option>Organization</option><option>Student</option><option>Other</option></select></div>
+              <label class="consent"><input type="checkbox" name="marketingConsent" value="yes" required><span>I agree to receive occasional email updates from Stafford Riley Publishing. I understand I can unsubscribe at any time.</span></label>
+              <button class="button primary form-button" type="submit">Sign up for updates</button>
+              <p class="form-status" aria-live="polite"></p>
+              <p class="form-note">Your information will be used for SRP updates and will not be displayed publicly.</p>
+            </form>
+          </div>
+          <div class="form-card">
+            <h3>Contact Us</h3>
+            <p>Send a question or inquiry about educational resources, partnerships, or institutional opportunities.</p>
+            <form class="srp-form" method="post" action="https://script.google.com/macros/s/AKfycbz1oGCdQbyJjb0EnkTcC1j0biXejsnWSuJJbjRpOW8VJLUoEAGbklY3q5nGvQkgpEwz/exec" target="srp-form-frame">
+              <input type="hidden" name="formType" value="contact">
+              <div class="hp-field" aria-hidden="true"><label>Leave this field empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+              <div class="field"><label for="srp-contact-name">Name</label><input id="srp-contact-name" name="name" type="text" maxlength="150" autocomplete="name" required></div>
+              <div class="field"><label for="srp-contact-email">Email address</label><input id="srp-contact-email" name="email" type="email" maxlength="254" autocomplete="email" required></div>
+              <div class="field"><label for="srp-organization">Organization <span style="font-weight:normal;">(optional)</span></label><input id="srp-organization" name="organization" type="text" maxlength="200" autocomplete="organization"></div>
+              <div class="field"><label for="srp-inquiry-type">Inquiry type</label><select id="srp-inquiry-type" name="inquiryType" required><option value="">Select one</option><option>General</option><option>Educational Resources</option><option>Institutional</option><option>Partnership</option><option>Other</option></select></div>
+              <div class="field"><label for="srp-message">Message</label><textarea id="srp-message" name="message" maxlength="5000" required></textarea></div>
+              <button class="button primary form-button" type="submit">Send inquiry</button>
+              <p class="form-status" aria-live="polite"></p>
+              <p class="form-note">Submitting this form does not sign you up for marketing emails.</p>
+            </form>
+          </div>
+        </div>
+        <iframe class="form-frame" name="srp-form-frame" title="Form submission response"></iframe>
       </div>
     </section>
   </main>
@@ -186,6 +238,47 @@
       <span>Independent educational publishing</span>
     </div>
   </footer>
-  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+    (function () {
+      const forms = document.querySelectorAll(".srp-form");
+      let activeForm = null;
+      let responseTimer = null;
+      forms.forEach(function (form) {
+        form.addEventListener("submit", function (event) {
+          if (activeForm) {
+            event.preventDefault();
+            return;
+          }
+          activeForm = form;
+          const button = form.querySelector('button[type="submit"]');
+          const status = form.querySelector(".form-status");
+          button.disabled = true;
+          status.textContent = "Sending your submission…";
+          responseTimer = window.setTimeout(function () {
+            if (activeForm === form) {
+              status.textContent = "We couldn't confirm the submission. Please try again.";
+              button.disabled = false;
+              activeForm = null;
+            }
+          }, 20000);
+        });
+      });
+      window.addEventListener("message", function (event) {
+        if (!event.source || event.source !== document.querySelector('iframe[name="srp-form-frame"]').contentWindow) return;
+        const data = event.data;
+        if (!data || data.type !== "srpFormResponse" || !activeForm) return;
+        window.clearTimeout(responseTimer);
+        const button = activeForm.querySelector('button[type="submit"]');
+        const status = activeForm.querySelector(".form-status");
+        status.textContent = data.success
+          ? (activeForm.querySelector('[name="formType"]').value === "subscriber" ? "You're subscribed. Thank you for joining us." : "Your inquiry has been received. Thank you for contacting us.")
+          : (data.message || "We couldn't process your submission. Please check your details and try again.");
+        if (data.success) activeForm.reset();
+        button.disabled = false;
+        activeForm = null;
+      });
+    })();
+  </script>
 </body>
 </html>
