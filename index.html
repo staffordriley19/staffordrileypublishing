@@ -265,7 +265,9 @@
         });
       });
       window.addEventListener("message", function (event) {
-        if (!event.source || event.source !== document.querySelector('iframe[name="srp-form-frame"]').contentWindow) return;
+        const trustedOrigin = event.origin === "https://script.google.com" ||
+          /^https:\/\/([a-z0-9-]+\.)*googleusercontent\.com$/i.test(event.origin);
+        if (!trustedOrigin) return;
         const data = event.data;
         if (!data || data.type !== "srpFormResponse" || !activeForm) return;
         window.clearTimeout(responseTimer);
