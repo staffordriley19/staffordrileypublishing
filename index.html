@@ -86,13 +86,24 @@
     .form-note { margin-top: 12px; color: var(--muted); font-size: 11px; }
     .hp-field { position: absolute; left: -5000px; width: 1px; height: 1px; overflow: hidden; }
     .form-frame { display: none; }
+
+    .academy-preview { background: #E9E8DD; }
+    .academy-intro { max-width: 720px; margin-bottom: 35px; }
+    .academy-intro h2 { font-size: clamp(36px, 4.5vw, 50px); }
+    .academy-intro p { max-width: 650px; color: var(--muted); font-size: 17px; }
+    .academy-home-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+    .academy-home-card { padding: 30px; background: #fff; border: 1px solid var(--line); }
+    .academy-kicker { color: var(--gold); font-size: 10px; font-weight: bold; letter-spacing: .16em; text-transform: uppercase; }
+    .academy-home-card h3 { margin: 14px 0 8px; font-size: 27px; }
+    .academy-home-card p { margin-bottom: 0; color: var(--muted); }
+
     @media (max-width: 760px) {
       .nav { padding: 12px 0; align-items: flex-start; flex-direction: column; }
       .brand-logo-wrap { width: 84px; height: 84px; }
       nav { width: 100%; flex-wrap: wrap; gap: 15px 20px; }
       .hero { padding: 66px 0; }
       section { padding: 58px 0; }
-      .cards, .feature-grid, .about-grid { grid-template-columns: 1fr; gap: 22px; }
+      .cards, .feature-grid, .about-grid, .academy-home-grid { grid-template-columns: 1fr; gap: 22px; }
       .pathways { grid-template-columns: 1fr; }
     }
   </style>
@@ -107,6 +118,7 @@
       <nav aria-label="Main navigation">
         <a href="#publishing">Our Focus</a>
         <a href="#featured">Featured Program</a>
+        <a href="#academy">AI Playbook Academy</a>
         <a href="#about">About</a>
         <a class="nav-cta" href="#contact">Get in Touch</a>
       </nav>
@@ -169,6 +181,22 @@
             <div class="pathway"><strong>Enrichment</strong><span>Greater depth and complexity</span></div>
           </div>
           <p style="color:#cbd5d9;font-size:13px;margin:25px 0 0;">Program details and availability will be announced as development milestones are completed.</p>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="academy" class="academy-preview">
+      <div class="wrap">
+        <div class="academy-intro">
+          <div class="eyebrow">A new learning division</div>
+          <h2>AI Playbook Academy</h2>
+          <p>Practical digital resources for people who want to use AI with greater clarity, confidence, and purpose in their careers and businesses.</p>
+          <a class="button primary" href="ai-playbook-academy/">Explore the Academy</a>
+        </div>
+        <div class="academy-home-grid">
+          <article class="academy-home-card"><span class="academy-kicker">Career development</span><h3>AI-powered job search resources</h3><p>Guides and workbooks for sharpening your positioning, preparing application materials, and approaching the job search with a clear plan.</p></article>
+          <article class="academy-home-card"><span class="academy-kicker">Business & marketing</span><h3>Master AI for Marketing</h3><p>An 11-part video course focused on applying AI to marketing strategy, content, campaigns, and business growth.</p></article>
         </div>
       </div>
     </section>
