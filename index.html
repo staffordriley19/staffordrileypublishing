@@ -242,43 +242,56 @@
     document.getElementById("year").textContent = new Date().getFullYear();
     (function () {
       const forms = document.querySelectorAll(".srp-form");
+      const responseFrame = document.querySelector('iframe[name="srp-form-frame"]');
       let activeForm = null;
       let responseTimer = null;
+      let submissionPending = false;
+
       forms.forEach(function (form) {
         form.addEventListener("submit", function (event) {
           if (activeForm) {
             event.preventDefault();
             return;
           }
+
           activeForm = form;
+          submissionPending = true;
+
           const button = form.querySelector('button[type="submit"]');
           const status = form.querySelector(".form-status");
+
           button.disabled = true;
           status.textContent = "Sending your submission…";
+
           responseTimer = window.setTimeout(function () {
             if (activeForm === form) {
-              status.textContent = "We couldn't confirm the submission. Please try again.";
+              status.textContent = "We couldn't confirm the submission. Please check the spreadsheet before trying again.";
               button.disabled = false;
               activeForm = null;
+              submissionPending = false;
             }
-          }, 20000);
+          }, 30000);
         });
       });
-      window.addEventListener("message", function (event) {
-        const trustedOrigin = event.origin === "https://script.google.com" ||
-          /^https:\/\/([a-z0-9-]+\.)*googleusercontent\.com$/i.test(event.origin);
-        if (!trustedOrigin) return;
-        const data = event.data;
-        if (!data || data.type !== "srpFormResponse" || !activeForm) return;
+
+      responseFrame.addEventListener("load", function () {
+        if (!submissionPending || !activeForm) return;
+
         window.clearTimeout(responseTimer);
-        const button = activeForm.querySelector('button[type="submit"]');
-        const status = activeForm.querySelector(".form-status");
-        status.textContent = data.success
-          ? (activeForm.querySelector('[name="formType"]').value === "subscriber" ? "You're subscribed. Thank you for joining us." : "Your inquiry has been received. Thank you for contacting us.")
-          : (data.message || "We couldn't process your submission. Please check your details and try again.");
-        if (data.success) activeForm.reset();
+
+        const form = activeForm;
+        const button = form.querySelector('button[type="submit"]');
+        const status = form.querySelector(".form-status");
+        const isSubscriber = form.querySelector('[name="formType"]').value === "subscriber";
+
+        status.textContent = isSubscriber
+          ? "Your signup was submitted. Thank you for joining us."
+          : "Your inquiry was submitted. Thank you for contacting us.";
+
+        form.reset();
         button.disabled = false;
         activeForm = null;
+        submissionPending = false;
       });
     })();
   </script>
