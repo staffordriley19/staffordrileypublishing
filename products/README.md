@@ -1,5 +1,28 @@
-# SRP Products
+# AI Playbook Academy product catalog
 
-This directory contains published products developed by Stafford Riley Publishing.
+This folder contains public product detail pages and machine-readable product information for Stafford Riley Publishing.
 
-Products are organized by category and publication.
+| Product | Price | Product page |
+|---|---:|---|
+| AI Job Search Playbook | $29.99 USD | https://staffordrileypublishing.org/products/ai-job-search-playbook.html |
+| Prompt to Hire | $19.99 USD | https://staffordrileypublishing.org/products/prompt-to-hire.html |
+| AI Job Search Bundle | $39.99 USD | https://staffordrileypublishing.org/products/ai-job-search-bundle.html |
+
+Checkout uses the existing Stripe Payment Links. Do not modify live Stripe prices, products, or payment links from this repository.
+
+## OpenAI product discovery feed
+
+Hosted JSONL feed: https://staffordrileypublishing.org/products/openai-product-feed.jsonl
+
+The feed uses the currently documented OpenAI product discovery fields for stable file uploads. Each record includes a stable item ID, public product URL, brand, seller, direct product image, price, explicit availability, and US market fields.
+
+The feed supports discovery only. It does not create carts, process payments, or guarantee product placement. Upload it through the merchant/business portal if Stafford Riley Publishing is approved and the portal is available to the account.
+
+## Maintenance rules
+
+1. Keep prices synchronized with the live Stripe checkout and product pages.
+2. Never invent reviews, ratings, testimonials, endorsements, or performance claims.
+3. Keep product item IDs stable.
+4. Update the feed whenever product details, price, availability, or product URLs change.
+5. Confirm the live Stripe checkout before changing any purchase URL.
+6. Do not commit Stripe secret keys, webhook secrets, customer data, or private download files.
