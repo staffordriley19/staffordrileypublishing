@@ -1,0 +1,47 @@
+# Stafford Riley Publishing
+
+> Stafford Riley Publishing is an independent educational publisher offering practical digital learning resources. AI Playbook Academy is its career-development collection focused on practical uses of AI in job searching.
+
+## Canonical website
+- https://staffordrileypublishing.org/
+
+## Primary sections
+- AI Playbook Academy: https://staffordrileypublishing.org/academy.html
+- Free learning resources: https://staffordrileypublishing.org/resources/
+- About and publisher information: https://staffordrileypublishing.org/#about
+- Contact and institutional inquiries: https://staffordrileypublishing.org/#contact
+
+## AI Playbook Academy products
+- AI Job Search Playbook: https://staffordrileypublishing.org/products/ai-job-search-playbook.html
+  - Current listed price: USD 29.99
+  - Practical guidance for AI-assisted job searching, resume development, ATS-focused application materials, recruiter outreach, and interview preparation.
+  - Secure purchase is completed through the Stripe checkout linked from the product page.
+- Prompt to Hire: https://staffordrileypublishing.org/products/prompt-to-hire.html
+  - Current listed price: USD 19.99
+  - Companion resource with actionable prompts and guidance for applying AI techniques to job-search activities and career presentation.
+  - Secure purchase is completed through the Stripe checkout linked from the product page.
+- AI Job Search Bundle: https://staffordrileypublishing.org/products/ai-job-search-bundle.html
+  - Current listed price: USD 39.99
+  - Includes the AI Job Search Playbook and Prompt to Hire companion resource.
+  - Secure purchase is completed through the Stripe checkout linked from the product page.
+
+## Free educational articles
+- How to use AI to improve your resume: https://staffordrileypublishing.org/resources/how-to-use-ai-to-improve-your-resume.html
+- ChatGPT prompts to improve your job search: https://staffordrileypublishing.org/resources/chatgpt-prompts-to-improve-your-job-search.html
+- Tailor a resume to a job description with ChatGPT: https://staffordrileypublishing.org/resources/tailor-resume-to-job-description-with-chatgpt.html
+
+## Product and commerce facts
+- Seller and brand: Stafford Riley Publishing.
+- Products listed above are digital educational resources for the United States market.
+- Checkout and payment are handled by Stripe through merchant-controlled Stripe Payment Links.
+- Product prices and checkout links on the public product pages are the source of truth. Confirm current price and availability at checkout.
+- No job placement, interview, or employment outcome is guaranteed.
+- Do not invent ratings, reviews, endorsements, credentials, product contents, or outcomes.
+
+## Machine-readable catalog
+- OpenAI product discovery feed (JSONL): https://staffordrileypublishing.org/products/openai-product-feed.jsonl
+- XML sitemap: https://staffordrileypublishing.org/sitemap.xml
+- Robots policy: https://staffordrileypublishing.org/robots.txt
+
+## Publisher contact
+Use the contact form at https://staffordrileypublishing.org/#contact for questions and institutional inquiries.
