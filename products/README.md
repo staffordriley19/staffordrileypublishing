@@ -14,7 +14,9 @@ Checkout uses the existing Stripe Payment Links. Do not modify live Stripe price
 
 Hosted JSONL feed: https://staffordrileypublishing.org/products/openai-product-feed.jsonl
 
-The feed uses the currently documented OpenAI product discovery fields for stable file uploads. Each record includes a stable item ID, public product URL, brand, seller, direct product image, price, explicit availability, and US market fields.
+The feed is a discovery-feed draft using the currently documented stable file-upload fields. Each record includes a stable item ID, public product URL, brand, seller, image URL, price, explicit availability, and US market fields.
+
+**Do not submit the feed yet.** The current image assets are temporary SVG graphics. OpenAI's stable file-upload schema calls for a direct product image URL such as JPEG or PNG. Replace these temporary graphics with the actual book-cover images, publish them as public JPEG or PNG files, update the three feed image URLs, and validate the feed in the merchant portal before submission. The bundle image should show both actual book covers together.
 
 The feed supports discovery only. It does not create carts, process payments, or guarantee product placement. Upload it through the merchant/business portal if Stafford Riley Publishing is approved and the portal is available to the account.
 
