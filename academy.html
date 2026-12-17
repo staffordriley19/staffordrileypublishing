@@ -22,22 +22,22 @@
   <meta name="theme-color" content="#183D3A">
   <title>AI Playbook Academy | Stafford Riley Publishing</title>
   <style>
-    :root { --ink:#292D2B; --muted:#5F6963; --paper:#F4EBDD; --white:#fff; --navy:#183D3A; --blue:#426A5E; --gold:#C66B4E; --line:#E4DDD1; --soft:#E9E8DD; --serif:Georgia,"Times New Roman",serif; --sans:Arial,Helvetica,sans-serif; }
+    :root { --ink:#14243A; --muted:#53647A; --paper:#F2F5F9; --white:#fff; --navy:#071629; --blue:#12AEEB; --gold:#F2C400; --line:#D8E2EE; --soft:#E8F3FA; --serif:Georgia,"Times New Roman",serif; --sans:Arial,Helvetica,sans-serif; }
     *{box-sizing:border-box} body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.6} a{color:inherit}
     .wrap{width:min(1080px,calc(100% - 40px));margin:0 auto}
     header{background:#fff;border-bottom:1px solid var(--line)} .nav{min-height:86px;display:flex;align-items:center;justify-content:space-between;gap:20px}
     .brand{display:flex;align-items:center;gap:13px;text-decoration:none}.logo{width:84px;height:84px;object-fit:contain}.brand-name{font:19px var(--serif);display:block}.brand-sub{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
     nav{display:flex;gap:22px;flex-wrap:wrap}nav a{text-decoration:none;color:var(--muted);font-size:13px}
-    .hero{padding:82px 0;background:linear-gradient(115deg,#E9E8DD,#F4EBDD)}.eyebrow{color:var(--blue);font-size:11px;font-weight:bold;letter-spacing:.19em;text-transform:uppercase}
+    .hero{padding:82px 0;background:linear-gradient(115deg,#061426,#102B49);color:#fff}.hero h1{color:#fff}.hero p{color:#D5E2F0}.eyebrow{color:var(--blue);font-size:11px;font-weight:bold;letter-spacing:.19em;text-transform:uppercase}
     h1,h2,h3{font-family:var(--serif);font-weight:normal;line-height:1.15}h1{max-width:780px;font-size:clamp(42px,6vw,66px);margin:18px 0}
     .hero p{max-width:700px;color:var(--muted);font-size:17px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
-    .button{display:inline-block;padding:13px 19px;text-decoration:none;font-size:13px;font-weight:bold}.primary{background:var(--navy);color:#fff}.secondary{border:1px solid #A8B9A1;color:var(--navy)}
+    .button{display:inline-block;padding:13px 19px;text-decoration:none;font-size:13px;font-weight:bold}.primary{background:var(--blue);color:#061426}.secondary{border:1px solid var(--gold);color:#fff}
     section{padding:68px 0}.intro{max-width:720px;margin-bottom:32px}.intro h2{font-size:clamp(32px,4vw,44px);margin:12px 0}.intro p,.product p{color:var(--muted)}
-    .products{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.product{background:#fff;border:1px solid var(--line);padding:27px;display:flex;flex-direction:column;min-height:300px}
-    .product .number{color:var(--gold);font:25px var(--serif)}.product h3{font-size:25px;margin:15px 0 8px}.price{font:26px var(--serif);color:var(--navy);margin-top:auto;padding-top:18px;text-align:center}.policy{font-size:11px;line-height:1.5;color:var(--muted);text-align:center;margin:12px 0 0}.buy{display:inline-block;align-self:center;min-width:190px;margin-top:14px;padding:13px 18px;background:var(--navy);color:#fff;text-decoration:none;text-align:center;font-size:13px;font-weight:bold}.buy:hover{background:var(--blue)}.learn{display:inline-block;align-self:center;margin-top:11px;color:var(--navy);font-size:12px;font-weight:bold;text-decoration:underline;text-underline-offset:3px}
-    .included{background:var(--navy);color:#fff}.included h2{font-size:clamp(32px,4vw,44px)}.included p{color:#d0d9dd;max-width:760px}
-    .benefits{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}.benefit{padding:20px;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.05)}.benefit strong{font:20px var(--serif)}
-    footer{padding:28px 0;background:var(--navy);color:var(--paper);font-size:12px}footer a{color:#E7B39F;text-decoration:none}
+    .products{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.product{background:#fff;border:1px solid #D7E5F1;border-top:4px solid var(--blue);padding:27px;display:flex;flex-direction:column;min-height:300px}
+    .product .number{color:#087FB5;font:25px var(--serif)}.product h3{font-size:25px;margin:15px 0 8px}.price{font:26px var(--serif);color:var(--navy);margin-top:auto;padding-top:18px;text-align:center}.policy{font-size:11px;line-height:1.5;color:var(--muted);text-align:center;margin:12px 0 0}.buy{display:inline-block;align-self:center;min-width:190px;margin-top:14px;padding:13px 18px;background:var(--blue);color:#061426;text-decoration:none;text-align:center;font-size:13px;font-weight:bold}.buy:hover{background:var(--gold);color:#071629}.learn{display:inline-block;align-self:center;margin-top:11px;color:var(--navy);font-size:12px;font-weight:bold;text-decoration:underline;text-underline-offset:3px}
+    .included{background:#071629;color:#fff;border-top:5px solid var(--blue)}.included h2{font-size:clamp(32px,4vw,44px)}.included p{color:#D5E2F0;max-width:760px}
+    .benefits{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}.benefit{padding:20px;border:1px solid rgba(18,174,235,.48);background:rgba(255,255,255,.05)}.benefit strong{font:20px var(--serif)}
+    footer{padding:28px 0;background:#071629;color:#EAF1F8;font-size:12px;border-top:3px solid var(--gold)}footer a{color:var(--gold);text-decoration:none}
     @media(max-width:760px){.nav{padding:12px 0;align-items:flex-start;flex-direction:column}.logo{width:70px;height:70px}.products,.benefits{grid-template-columns:1fr}.hero{padding:60px 0}section{padding:52px 0}}
   </style>
 </head>
@@ -63,7 +63,7 @@
     </div>
   </div></section>
   <section class="included"><div class="wrap">
-    <div class="eyebrow" style="color:#e3bd7d">What the Academy focuses on</div><h2>Use AI with a clear purpose.</h2>
+    <div class="eyebrow" style="color:#F2C400">What the Academy focuses on</div><h2>Use AI with a clear purpose.</h2>
     <p>AI Playbook Academy focuses on practical career-development applications, not generic AI theory. The resources address the steps job seekers take to communicate their value and navigate the hiring process.</p>
     <div class="benefits"><div class="benefit"><strong>Resume & ATS preparation</strong><p>Present relevant experience clearly and tailor application materials to a role.</p></div><div class="benefit"><strong>Recruiter outreach & professional communication</strong><p>Communicate your experience clearly and approach employer conversations with greater intention.</p></div><div class="benefit"><strong>Interview preparation</strong><p>Practice responses and prepare for more confident employer conversations.</p></div></div>
   </div></section>
