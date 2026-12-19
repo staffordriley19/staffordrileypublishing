@@ -12,15 +12,15 @@
 - Contact and institutional inquiries: https://staffordrileypublishing.org/#contact
 
 ## AI Playbook Academy products
-- AI Job Search Playbook: https://staffordrileypublishing.org/products/ai-job-search-playbook.html
+- AI Job Search Playbook: https://staffordrileypublishing.org/academy.html#ai-job-search-playbook
   - Current listed price: USD 29.99
   - 13-chapter guide covering job-description analysis, ATS-aware resumes, 10+ resume and cover-letter templates, finance, healthcare, SaaS and public-sector examples, LinkedIn, interviews, networking, and a seven-day job-search sprint.
   - Secure purchase is completed through the Stripe checkout linked from the product page.
-- Prompt to Hire: https://staffordrileypublishing.org/products/prompt-to-hire.html
+- Prompt to Hire: https://staffordrileypublishing.org/academy.html#prompt-to-hire
   - Current listed price: USD 19.99
   - 12-chapter companion promptbook with configurable prompts for job discovery, JD-to-resume alignment, cover letters, interview simulations, portfolio proof, recruiter messaging, compensation negotiation, LinkedIn, ATS troubleshooting, industry prompt packs, and a one-week action sprint.
   - Secure purchase is completed through the Stripe checkout linked from the product page.
-- AI Job Search Bundle: https://staffordrileypublishing.org/products/ai-job-search-bundle.html
+- AI Job Search Bundle: https://staffordrileypublishing.org/academy.html#ai-job-search-bundle
   - Current listed price: USD 39.99
   - Includes both complete resources: the 13-chapter AI Job Search Playbook and the 12-chapter Prompt to Hire companion promptbook.
   - Secure purchase is completed through the Stripe checkout linked from the product page.
