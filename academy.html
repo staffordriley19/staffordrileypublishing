@@ -67,5 +67,31 @@
 <footer><div class="wrap">© <span id="year">2026</span> Stafford Riley Publishing. All rights reserved. <span style="float:right"><a href="index.html">Main website</a></span></div><div class="wrap" style="margin-top:6px;font-size:11px;opacity:.85;">An imprint/brand of Stafford Riley Consulting Group LLC.</div>
 </footer>
 <script>document.getElementById("year").textContent=new Date().getFullYear();</script>
+<script>
+(() => {
+  // Only forward campaign labels. Never copy the full query string to checkout.
+  const query = new URLSearchParams(location.search);
+  const tags = new URLSearchParams();
+  for (const key of ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term']) {
+    const value = query.get(key);
+    if (value && /^[A-Za-z0-9_-]{1,150}$/.test(value)) tags.set(key, value);
+  }
+  if (!tags.has('utm_source')) return;
+  const label = key => (tags.get(key) || 'na').slice(0, 36);
+  for (const button of document.querySelectorAll('article.product a.buy')) {
+    const checkout = new URL(button.href);
+    if (checkout.origin !== 'https://buy.stripe.com') continue;
+    const product = button.closest('article').id;
+    for (const [key, value] of tags) checkout.searchParams.set(key, value);
+    // Campaign-level reporting only. A reference is never proof of payment.
+    const ref = ['srp', label('utm_source'), label('utm_medium'), label('utm_campaign'),
+      label('utm_content'), product].join('__');
+    if (!checkout.searchParams.has('client_reference_id') && ref.length <= 200) {
+      checkout.searchParams.set('client_reference_id', ref);
+    }
+    button.href = checkout.href;
+  }
+})();
+</script>
 </body>
 </html>
