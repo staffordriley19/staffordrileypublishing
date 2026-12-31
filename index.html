@@ -202,12 +202,14 @@
     <section class="feature" id="featured">
       <div class="wrap feature-grid">
         <div class="feature-copy">
-          <div class="eyebrow">2027 Edition · Digital workbook</div>
+          <div class="eyebrow"><span id="release-label">Launching January 1, 2027 at midnight CST</span></div>
           <h2>Grade 3 Reading Mastery</h2>
           <p>Give your third grader 36 weeks of reading practice designed around Texas English Language Arts and Reading objectives. Choose the level of support that fits your child each week.</p>
           <p><strong style="color:white">$99 one-time purchase</strong><br>Includes the Family Edition and fillable Student Edition as digital PDFs. No subscription required.</p>
+          <a id="release-notify" class="button" style="background:white;color:var(--navy)" href="#contact">Get launch updates</a>
+          <div id="release-actions" style="display:none">
           <a id="grade3-order" class="button" style="background:white;color:var(--navy)" href="#book-inquiry">Request ordering details</a>
-          <p style="font-size:14px">We’ll follow up by email. No payment is collected on this form.</p>
+          <p style="font-size:14px">We’ll follow up by email. No payment is collected on this form.</p></div>
         </div>
         <div class="feature-panel">
           <div class="eyebrow">One learning goal. Multiple pathways.</div>
@@ -367,6 +369,13 @@
     })();
   </script>
 <script>
+(function scheduleRelease(){
+ const remaining=Date.parse('2027-01-01T06:00:00Z')-Date.now();
+ if(remaining>0){setTimeout(scheduleRelease,Math.min(remaining,60000));return;}
+ document.getElementById('release-label').textContent='Now available · 2027 Edition';
+ document.getElementById('release-notify').style.display='none';
+ document.getElementById('release-actions').style.display='block';
+})();
 document.getElementById('grade3-order').addEventListener('click',function(){
  const message=document.getElementById('srp-message');
  if(!message.value.trim()){
