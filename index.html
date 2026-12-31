@@ -208,8 +208,8 @@
           <p><strong style="color:white">$99 one-time purchase</strong><br>Includes the Family Edition and fillable Student Edition as digital PDFs. No subscription required.</p>
           <a id="release-notify" class="button" style="background:white;color:var(--navy)" href="#contact">Get launch updates</a>
           <div id="release-actions" style="display:none">
-          <a id="grade3-order" class="button" style="background:white;color:var(--navy)" href="#book-inquiry">Request ordering details</a>
-          <p style="font-size:14px">We’ll follow up by email. No payment is collected on this form.</p></div>
+          <a id="grade3-order" class="button" style="background:white;color:var(--navy)" href="https://dkjivaflyfvhygstpham.supabase.co/functions/v1/grade3-checkout-2027" rel="nofollow noreferrer">Buy Now · $99</a>
+          <p style="font-size:14px">Pay securely through Stripe. After payment, check your email for both PDF download links.</p></div>
         </div>
         <div class="feature-panel">
           <div class="eyebrow">One learning goal. Multiple pathways.</div>
@@ -376,13 +376,6 @@
  document.getElementById('release-notify').style.display='none';
  document.getElementById('release-actions').style.display='block';
 })();
-document.getElementById('grade3-order').addEventListener('click',function(){
- const message=document.getElementById('srp-message');
- if(!message.value.trim()){
- document.getElementById('srp-inquiry-type').value='Educational Resources';
- message.value='Please email me ordering details for Grade 3 Reading Mastery (2027 Edition, $99).';
- }
-});
 </script>
 </body>
 </html>
