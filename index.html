@@ -155,7 +155,7 @@
         <a href="#publishing">Our Focus</a>
         <a href="#academy">AI Playbook Academy</a>
         <a href="resources/index.html">Resources</a>
-        <a href="#featured">Featured Program</a>
+        <a href="#featured">Grade 3 Reading</a>
         <a href="#about">About</a>
         <a class="nav-cta" href="#contact">Get in Touch</a>
       </nav>
@@ -169,7 +169,7 @@
         <h1>Resources that help learners move forward.</h1>
         <p>Stafford Riley Publishing develops thoughtful, practical learning resources designed to support students, families, and educators with clear instruction and purposeful practice.</p>
         <div class="actions">
-          <a class="button primary" href="#featured">Explore our featured program</a>
+          <a class="button primary" href="#featured">Explore Grade 3 Reading Mastery</a>
           <a class="button secondary" href="#about">Learn about SRP</a>
         </div>
       </div>
@@ -202,10 +202,12 @@
     <section class="feature" id="featured">
       <div class="wrap feature-grid">
         <div class="feature-copy">
-          <div class="eyebrow">Featured development</div>
+          <div class="eyebrow">2027 Edition · Digital workbook</div>
           <h2>Grade 3 Reading Mastery</h2>
-          <p>A planned, comprehensive literacy program designed around Texas Grade 3 English Language Arts and Reading learning objectives.</p>
-          <p>Development is focused on a clear progression of instruction and practice, with differentiated learning pathways to support a range of student needs.</p>
+          <p>Give your third grader 36 weeks of reading practice designed around Texas English Language Arts and Reading objectives. Choose the level of support that fits your child each week.</p>
+          <p><strong style="color:white">$99 one-time purchase</strong><br>Includes the Family Edition and fillable Student Edition as digital PDFs. No subscription required.</p>
+          <a id="grade3-order" class="button" style="background:white;color:var(--navy)" href="#book-inquiry">Request ordering details</a>
+          <p style="font-size:14px">We’ll follow up by email. No payment is collected on this form.</p>
         </div>
         <div class="feature-panel">
           <div class="eyebrow">One learning goal. Multiple pathways.</div>
@@ -214,7 +216,7 @@
             <div class="pathway"><strong>Supported</strong><span>Additional scaffolding and guidance</span></div>
             <div class="pathway"><strong>Enrichment</strong><span>Greater depth and complexity</span></div>
           </div>
-          <p style="color:#cbd5d9;font-size:13px;margin:25px 0 0;">Program details and availability will be announced as development milestones are completed.</p>
+          <p style="color:#cbd5d9;font-size:13px;margin:25px 0 0;"><strong style="color:white">Coming soon</strong><br>We’re developing an optional online subscription for interactive reading practice. <a style="color:white;text-decoration:underline" href="#contact">Get launch updates</a>.</p>
         </div>
       </div>
     </section>
@@ -278,7 +280,7 @@
               <p class="form-note">Your information will be used for SRP updates and will not be displayed publicly.</p>
             </form>
           </div>
-          <div class="form-card">
+          <div class="form-card" id="book-inquiry" style="scroll-margin-top:110px">
             <h3>Contact Us</h3>
             <p>Send a question or inquiry about educational resources, partnerships, or institutional opportunities.</p>
             <form class="srp-form" method="post" action="https://script.google.com/macros/s/AKfycbz1oGCdQbyJjb0EnkTcC1j0biXejsnWSuJJbjRpOW8VJLUoEAGbklY3q5nGvQkgpEwz/exec" target="srp-form-frame">
@@ -364,5 +366,14 @@
       });
     })();
   </script>
+<script>
+document.getElementById('grade3-order').addEventListener('click',function(){
+ const message=document.getElementById('srp-message');
+ if(!message.value.trim()){
+ document.getElementById('srp-inquiry-type').value='Educational Resources';
+ message.value='Please email me ordering details for Grade 3 Reading Mastery (2027 Edition, $99).';
+ }
+});
+</script>
 </body>
 </html>
