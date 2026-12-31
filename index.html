@@ -102,6 +102,18 @@
     .feature { background: var(--navy); color: white; }
     .feature-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 65px; align-items: center; }
     .feature .eyebrow { color: #e3bd7d; }
+    #release-label {
+      display: block;
+      font-size: clamp(22px, 2.35vw, 30px);
+      line-height: 1.22;
+      font-weight: 800;
+      letter-spacing: -.015em;
+      text-transform: none;
+      text-wrap: balance;
+      color: #ffda94;
+      margin-bottom: 20px;
+    }
+    #release-label .launch-time { display: block; }
     .feature h2 { font-size: clamp(34px, 4vw, 48px); }
     .feature-copy p { color: #d0d9dd; }
     .feature-panel { padding: 34px; border: 1px solid rgba(255,255,255,.2); background: rgba(255,255,255,.05); }
@@ -202,7 +214,7 @@
     <section class="feature" id="featured">
       <div class="wrap feature-grid">
         <div class="feature-copy">
-          <div class="eyebrow"><span id="release-label">Launching January 1, 2027 at midnight CST</span></div>
+          <div class="eyebrow"><span id="release-label">Launching January 1, 2027 <span class="launch-time">at midnight CST</span></span></div>
           <h2>Grade 3 Reading Mastery</h2>
           <p>Give your third grader 36 weeks of reading practice designed around Texas English Language Arts and Reading objectives. Choose the level of support that fits your child each week.</p>
           <p><strong style="color:white">$99 one-time purchase</strong><br>Includes the Family Edition and fillable Student Edition as digital PDFs. No subscription required.</p>
